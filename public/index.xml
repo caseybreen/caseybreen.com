@@ -1780,7 +1780,7 @@ data.head()
 &lt;p&gt;Demo:&lt;/p&gt;
 
 
-&lt;div id=&#34;chart-685371942&#34; class=&#34;chart pb-3&#34; style=&#34;max-width: 100%; margin: auto;&#34;&gt;&lt;/div&gt;
+&lt;div id=&#34;chart-162489735&#34; class=&#34;chart pb-3&#34; style=&#34;max-width: 100%; margin: auto;&#34;&gt;&lt;/div&gt;
 &lt;script&gt;
   (function() {
     let a = setInterval( function() {
@@ -1790,7 +1790,7 @@ data.head()
       clearInterval( a );
 
       Plotly.d3.json(&#34;./line-chart.json&#34;, function(chart) {
-        Plotly.plot(&#39;chart-685371942&#39;, chart.data, chart.layout, {responsive: true});
+        Plotly.plot(&#39;chart-162489735&#39;, chart.data, chart.layout, {responsive: true});
       });
     }, 500 );
   })();
@@ -2172,6 +2172,27 @@ The explosion in digitization of large-scale administrative data and advances in
 &lt;hr&gt;
 &lt;ol reversed&gt;
 &lt;li&gt;
+Andrea Miranda-González, Katerine S. Perez, and &lt;b&gt;Casey F. Breen&lt;/b&gt;. “Country-of-Origin Variation in the Hispanic Mortality Paradox: Evidence from Social Security Mortality Records.” 2026. &lt;i&gt; Social Science &amp;amp; Medicine. &lt;/i&gt; 120091.&lt;!-- Links to pubs, abstract, etc. --&gt;
+&lt;!-- Publication --&gt;
+&lt;a style=&#34;white-space: nowrap&#34; href=&#34;https://doi.org/10.1016/j.socscimed.2026.120091&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;
+&lt;button type=&#34;button&#34; class=&#34;btn btn-outline-primary&#34;&gt;Publication&lt;/button&gt; &lt;/a&gt;
+&lt;!-- PDF --&gt;
+&lt;a style=&#34;white-space: nowrap&#34; href=&#34;https://caseybreen.github.io/media/papers/Miranda-Gonzalez et al. - 2026 - Country-of-origin variation in the Hispanic mortality paradox.pdf&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;
+&lt;button type=&#34;button&#34; class=&#34;btn btn-outline-primary&#34;&gt;PDF&lt;/button&gt; &lt;/a&gt;
+&lt;!-- Open Access --&gt;
+&lt;a style=&#34;white-space: nowrap&#34; href=&#34;https://osf.io/preprints/socarxiv/yqwt8_v3&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;
+&lt;button type=&#34;button&#34; class=&#34;btn btn-outline-primary&#34;&gt;Open Access&lt;/button&gt; &lt;/a&gt; 
+&lt;!-- Replication --&gt;
+&lt;a style=&#34;white-space: nowrap&#34; href=&#34;https://doi.org/10.5281/zenodo.24669786&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;
+&lt;button type=&#34;button&#34; class=&#34;btn btn-outline-primary&#34;&gt;Replication&lt;/button&gt; &lt;/a&gt; 
+&lt;a href=&#34;#abstract-hispanic-paradox&#34; class=&#34;btn btn-outline-primary&#34; data-toggle=&#34;collapse&#34;&gt;Abstract&lt;/a&gt;
+&lt;!-- Abstract --&gt;
+&lt;div id=&#34;abstract-hispanic-paradox&#34; class=&#34;collapse&#34;&gt;
+&lt;br /&gt;
+Hispanic immigrants in the United States face persistent socioeconomic disadvantage but paradoxically experience lower mortality throughout the life course. We document this Hispanic mortality paradox across 21 national-origin groups and Puerto Rico using the Berkeley Unified Numident Mortality Database (BUNMD), which contains Social Security administrative mortality records from 1988–2005. The paradox extends to the majority of countries in South America, Central America, and the Hispanic Caribbean. However, the magnitude of the mortality advantage varies substantially by country of origin, state of arrival, and period of arrival, demonstrating the importance of examining subgroup-specific outcomes rather than treating Hispanics as a monolithic population. Taken together, these findings highlight the need to move beyond the aggregated Hispanic category and recognize how diverse migration histories, periods of arrival, and destination contexts shape the mortality outcomes of Hispanic immigrants.
+&lt;/div&gt; 
+&lt;/li&gt;
+&lt;li&gt;
 &lt;b&gt;Casey F. Breen&lt;/b&gt; and Nathan Seltzer. “Structured Inequality, Uncertain Lifespans: Demographic Perspectives on Predicting Individual-level Longevity.” 2026. &lt;i&gt; Population and Development Review. &lt;/i&gt; padr, 70065.&lt;!-- Links to pubs, abstract, etc. --&gt;
 &lt;a style=&#34;white-space: nowrap&#34; href=&#34;https://doi.org/10.1111/padr.70065&#34; target=&#34;_blank&#34; rel=&#34;noopener noreferrer&#34;&gt;
 &lt;button type=&#34;button&#34; class=&#34;btn btn-outline-primary&#34;&gt;Publication&lt;/button&gt; &lt;/a&gt; 
@@ -2426,6 +2447,12 @@ and best practices for data analysis in the social sciences. Each session is str
 
 
 
+&lt;p&gt;Dec. 2026: I gave four talks this semester: at the University of Wisconsin Department of Sociology [
+&lt;a href=&#34;https://caseybreen.github.io/media/talk_slides/breen_bw_mortality_crossover_wisconsin_2026.pdf&#34;&gt;Slides&lt;/a&gt;], the Minnesota Population Center [
+&lt;a href=&#34;https://caseybreen.github.io/media/talk_slides/breen_bw_mortality_crossover_minnesota_2026.pdf&#34;&gt;Slides&lt;/a&gt;], the UT-Austin Statistics and Data Science Seminar [
+&lt;a href=&#34;https://caseybreen.github.io/media/talk_slides/breen_utexas_sds_seminar_2026.pdf&#34;&gt;Slides&lt;/a&gt;], and Indiana University&amp;rsquo;s Workshop in Methods [
+&lt;a href=&#34;https://media.dlib.indiana.edu/media_objects/m900px02t&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Video&lt;/a&gt;, 
+&lt;a href=&#34;https://caseybreen.github.io/media/talk_slides/breen_linked_data_mortality_indiana_2026.pdf&#34;&gt;Slides&lt;/a&gt;].&lt;/p&gt;
 &lt;p&gt;Apr. 2026: New paper in PDR: 
 &lt;a href=&#34;https://onlinelibrary.wiley.com/doi/10.1111/padr.70065&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Structured Inequality, Uncertain Lifespans: Demographic Perspectives on Predicting Individual-level Longevity&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Nov. 2025: New paper in PNAS: 

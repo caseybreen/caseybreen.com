@@ -1780,7 +1780,7 @@ data.head()
 &lt;p&gt;Demo:&lt;/p&gt;
 
 
-&lt;div id=&#34;chart-162489735&#34; class=&#34;chart pb-3&#34; style=&#34;max-width: 100%; margin: auto;&#34;&gt;&lt;/div&gt;
+&lt;div id=&#34;chart-762854319&#34; class=&#34;chart pb-3&#34; style=&#34;max-width: 100%; margin: auto;&#34;&gt;&lt;/div&gt;
 &lt;script&gt;
   (function() {
     let a = setInterval( function() {
@@ -1790,7 +1790,7 @@ data.head()
       clearInterval( a );
 
       Plotly.d3.json(&#34;./line-chart.json&#34;, function(chart) {
-        Plotly.plot(&#39;chart-162489735&#39;, chart.data, chart.layout, {responsive: true});
+        Plotly.plot(&#39;chart-762854319&#39;, chart.data, chart.layout, {responsive: true});
       });
     }, 500 );
   })();
@@ -2447,10 +2447,10 @@ and best practices for data analysis in the social sciences. Each session is str
 
 
 
-&lt;p&gt;Dec. 2026: I gave four talks this semester: at the University of Wisconsin Department of Sociology [
-&lt;a href=&#34;https://caseybreen.github.io/media/talk_slides/breen_bw_mortality_crossover_wisconsin_2026.pdf&#34;&gt;Slides&lt;/a&gt;], the Minnesota Population Center [
-&lt;a href=&#34;https://caseybreen.github.io/media/talk_slides/breen_bw_mortality_crossover_minnesota_2026.pdf&#34;&gt;Slides&lt;/a&gt;], the UT-Austin Statistics and Data Science Seminar [
-&lt;a href=&#34;https://caseybreen.github.io/media/talk_slides/breen_utexas_sds_seminar_2026.pdf&#34;&gt;Slides&lt;/a&gt;], and Indiana University&amp;rsquo;s Workshop in Methods [
+&lt;p&gt;Dec. 2026: I had wonderful visits to give talks at the University of Minnesota [
+&lt;a href=&#34;https://caseybreen.github.io/media/talk_slides/breen_bw_mortality_crossover_minnesota_2026.pdf&#34;&gt;Slides&lt;/a&gt;], the University of Wisconsin [
+&lt;a href=&#34;https://caseybreen.github.io/media/talk_slides/breen_bw_mortality_crossover_wisconsin_2026.pdf&#34;&gt;Slides&lt;/a&gt;], UT-Austin (Statistics and Data Science) [
+&lt;a href=&#34;https://caseybreen.github.io/media/talk_slides/breen_utexas_sds_seminar_2026.pdf&#34;&gt;Slides&lt;/a&gt;], and Indiana University [
 &lt;a href=&#34;https://media.dlib.indiana.edu/media_objects/m900px02t&#34; target=&#34;_blank&#34; rel=&#34;noopener&#34;&gt;Video&lt;/a&gt;, 
 &lt;a href=&#34;https://caseybreen.github.io/media/talk_slides/breen_linked_data_mortality_indiana_2026.pdf&#34;&gt;Slides&lt;/a&gt;].&lt;/p&gt;
 &lt;p&gt;Apr. 2026: New paper in PDR: 
